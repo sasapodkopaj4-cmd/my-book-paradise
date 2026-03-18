@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книжковий Рай</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    
+    <style>
+    
+        body {
+            background: linear-gradient(135deg, #abcca8, #a8ccca);
+            color: #2c3e50;
+            font-family: 'Comfortaa', cursive, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Calibri', sans-serif;
+            color: #1a5a6b;
+            text-align: center;
+        }
+
+        .section-main-title {
+            font-size: 3.2rem;
+            margin-bottom: 5px;
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.5);
+
+        }
+
+        .section-main-subtitle {
+            color: #247a8d;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .section-subtitle {
+            color: #2d5a27;
+            text-transform: uppercase;
+            font-size: 0.95rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-top: 5px;
+            margin-bottom: 20px
+            color: #1a5a6b;
+        }
+
+        .logo-img {
+            display: block;
+            margin: 0 auto 20px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .section-main-button {
+            background-color: #3d9fb3;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1rem;
+            font-family: 'Comfortaa', sans-serif;
+            border-radius: 25px;
+            cursor: pointer;
+            display: block;
+            margin: 0 auto 40px;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .section-main-button:hover {
+            background-color: #45c0d9;
+            transform: scale(1.05);
+        }
+
+        .info-block {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        .second-section-name2 {
+            color: #1a5a6b;
+            font-weight: bold;
+            border-bottom: 2px solid #7aae873;
+        }
+
+        .third-section-books {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .third-section-book {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 15px;
+            width: 220px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: translateY -5px;
+        }
+
+        .third-section-book:hover {
+            transform: translateY(-5px);
+        }
+
+        .book-img {
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .book-title {
+            font-size: 1.1rem;
+            margin: 10px 0 5px;
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+
+        .book-author {
+            font-size: 0.9rem;
+            color: #555555;
+            margin: 0;
+        }
+
+        .book-price {
+            font-weight: bold;
+            color: #d35400;
+            font-size: 1.25rem;
+        }
+
+        .footer-content {
+            max-width: 600px;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        .subscription-form {
+            background: #fdfdfd;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+            margin-top: 30px;
+        }
+
+        .form-field {
+            color: #2c3e50
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .form-field label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 0.85rem;
+        }
+
+        .form-field input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #a8ccca;
+            border-radius: 10px;
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        .form-field input:focus {
+            border-color: #3d9fb3;
+        }
+
+        .submit-btn {
+            background-color: #1a5a6b;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            font-family: 'Comfortaa', sans-serif;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #247a8d;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: rgba(26, 90, 107, 0.2);
+            margin: 50px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="file:///C:/Users/Alexandra/Desktop/Book%20heaven/img/logo.png.png" alt="Книжковий Рай" width="600" class="logo-img">
+        <h1 class="section-main-title">Книжковий Рай</h1>
+        <h2 class="section-main-subtitle">Відкрий книгу — відкрий цілий світ</h2>
+        <button class="section-main-button" type="button">Дізнатися більше</button>
+    </header>
+
+    <hr>
+
+    <section class="info-block">
+        <h3 class="section-subtitle">ЛАСКАВО ПРОСИМО ДО КНИЖКОВОГО РАЮ</h3>
+        <h3 class="section-title">Про нашу бібліотеку</h3>
+        <p class="second-section-text">
+            «Книжковий рай» — це не просто онлайн-каталог, а сучасний цифровий простір, створений для тих, хто не уявляє свого життя без запаху нових сторінок та захопливих сюжетів. Ми віримо, що кожна книга має свого читача, тому зібрали унікальну колекцію: від безсмертної класики до найгарячіших новинок фентезі та наукової літератури.
+Наш простір побудований на принципах доступності та комфорту. Ми прагнемо, щоб шлях від пошуку до читання займав лише кілька кліків, а атмосфера нашого сайту надихала вас на нові відкриття та інтелектуальний ріст.
+</p>
+        <p class="second-section-name">
+            <span class="second-section-name2">Артем Вернидуб</span> — Засновник Книжкового Раю
+        </p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h3 class="section-subtitle">Знайдіть свою наступну улюблену історію</h3>
+        <h3 class="section-title">Рекомендовані новинки та бестселери, які варто прочитати саме зараз.
+</h3>
+        
+        <div class="third-section-books">
+            <div class="third-section-book">
+                <img src="img/book1.webp" alt="книга 1" width="180" height="260" class="book-img">
+                <h4 class="book-title">Останній хто помре</h4>
+                <p class="book-author">Тесс Геррітсен</p>
+                <p class="book-price">390 грн</p>
+            </div>
+            <div class="third-section-book">
+                <img src="img/book2.webp" alt="книга 2" width="180" height="260" class="book-img">
+                <h4 class="book-title">Тіні забутих предків</h4>
+                <p class="book-author">Михайло Коцюбинський</p>
+                <p class="book-price">350 грн</p>
+            </div>
+            <div class="third-section-book">
+                <img src="img/book3.jpg" alt="книга 3" width="180" height="260" class="book-img">
+                <h4 class="book-title">Літо сімнадцятого</h4>
+                <p class="book-author">Максим Онищенко</p>
+                <p class="book-price">430 грн</p>
+            </div>
+            <div class="third-section-book">
+                <img src="img/book4.jpg" alt="книга 4" width="180" height="260" class="book-img">
+                <h4 class="book-title">Людина в пошуках сенсу</h4>
+                <p class="book-author">Віктор Франкл</p>
+                <p class="book-price">200 грн</p>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <footer class="footer-content">
+        <h3 class="section-title">Коротка інформація про нашу спільноту</h3>
+        <p class="footer-text">
+         <span class="footer-text-main">«Книжковий рай» — це не просто платформа для читання, а велика родина книголюбів. Ми об'єднуємо тисячі читачів, які прагнуть саморозвитку, шукають натхнення у класиці та відкривають для себе нові світи сучасних авторів. Приєднуйтесь до наших обговорень, діліться відгуками та зростайте разом із нами!
+        <h3 class="section-title">Приєднуйтесь до нашої спільноти</h3>
+        <p class="footer-text">
+            <span class="footer-text-main">Станьте частиною нашої історії! Підпишіться на нашу розсилку, щоб першими дізнаватися про книжкові новинки, отримувати ексклюзивні добірки від експертів та запрошення на закриті літературні вечори. Жодного спаму — тільки те, що справді варте вашої уваги.
+.</span><br>
+            З будь-яких питань: 0 (800) 33-44-55
+        </p>
+
+        <form class="subscription-form">
+            <div class="form-field">
+                <label for="user-name">Ім’я</label>
+                <input type="text" id="user-name" placeholder="Ваше ім’я" required>
+            </div>
+            <div class="form-field">
+                <label for="user-email">Електронна пошта</label>
+                <input type="email" id="user-email" placeholder="example@mail.com" required>
+            </div>
+            <div class="form-field">
+                <label for="user-tel">Телефон</label>
+                <input type="tel" id="user-tel" placeholder="+380XXXXXXXXX" required>
+            </div>
+            <button type="submit" class="submit-btn">Підписатися</button>
+        </form>
+    </footer>
+
+</body>
+</html>
